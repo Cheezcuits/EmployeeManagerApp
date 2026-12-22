@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 #nullable disable
 
-namespace WebApplication1.Migrations
+namespace EmployeeManagerApp.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     [Migration("20261221144202_InitialCreate")]

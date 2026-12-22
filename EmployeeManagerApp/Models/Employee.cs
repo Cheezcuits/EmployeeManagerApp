@@ -16,5 +16,14 @@ namespace EmployeeManagerApp.Models
 
         [Range(1, 1000000)]
         public decimal Salary { get; set; }
+
+        public decimal CalculateAnnualBonus()
+        {
+            if (Salary < 0)
+            {
+                throw new ArgumentOutOfRangeException(nameof(Salary), "Salary cannot be negative.");
+            }
+            return Salary * 0.10m; // 10% of the salary as bonus
+        }
     }
 }
