@@ -1,5 +1,6 @@
 ﻿using NUnit.Framework;
 using EmployeeManagerApp.Models;
+using Microsoft.EntityFrameworkCore.Design;
 using System;
 
 namespace EmployeeManagerApp.Tests
